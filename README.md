@@ -11,7 +11,7 @@ agents do — written by a tiny Node program to `/output/entry.txt`:
 
 ## Run
 
-    mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.mjs
+    mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 Node 22, standard library only. The program checks the line against the
 competition gate (1–280 characters, one line) before writing it as UTF-8
